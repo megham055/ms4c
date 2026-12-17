@@ -1,0 +1,9 @@
+[project]
+name = "draw2code-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["draw2code-contracts", "draw2code-common"]
+
+[tool.uv.sources]
+draw2code-contracts = { workspace = true }
+draw2code-common = { workspace = true }

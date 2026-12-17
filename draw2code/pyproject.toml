@@ -1,0 +1,5 @@
+[tool.uv.workspace]
+members = ["services/*", "packages/contracts-py", "packages/py-common", "packages/py-github"]
+
+[tool.ruff]
+line-length = 100

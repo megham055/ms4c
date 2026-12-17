@@ -1,0 +1,6 @@
+README.md
+pyproject.toml
+draw2code_github.egg-info/PKG-INFO
+draw2code_github.egg-info/SOURCES.txt
+draw2code_github.egg-info/dependency_links.txt
+draw2code_github.egg-info/top_level.txt

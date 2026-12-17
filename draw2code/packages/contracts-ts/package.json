@@ -1,0 +1,5 @@
+{
+  "name": "@draw2code/contracts",
+  "private": true,
+  "main": "src/index.ts"
+}

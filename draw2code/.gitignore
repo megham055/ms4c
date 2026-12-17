@@ -1,0 +1,13 @@
+.env
+node_modules/
+.venv/
+__pycache__/
+dist/
+
+# Provider icon sets are downloaded by scripts/icons/fetch_icons.py (vendor licenses apply)
+apps/studio/public/icons/aws/
+apps/studio/public/icons/azure/
+apps/studio/public/icons/gcp/
+apps/studio/public/icons/index.json
+apps/studio/tests/e2e/screenshots/
+*.tsbuildinfo

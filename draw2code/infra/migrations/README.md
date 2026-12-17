@@ -1,0 +1,3 @@
+# infra/migrations
+
+Alembic migrations.

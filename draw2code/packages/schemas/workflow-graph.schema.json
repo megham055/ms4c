@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "workflow-graph",
+  "title": "WorkflowGraph",
+  "type": "object",
+  "required": ["schemaVersion", "nodes", "edges"],
+  "properties": {
+    "schemaVersion": { "type": "integer" },
+    "nodes": { "type": "array", "items": { "type": "object", "required": ["id", "type", "config"], "properties": { "id": { "type": "string" }, "type": { "type": "string" }, "config": { "type": "object" } } } },
+    "edges": { "type": "array", "items": { "type": "object", "required": ["source", "target"], "properties": { "source": { "type": "string" }, "target": { "type": "string" }, "sourceHandle": { "type": "string" } } } }
+  }
+}
