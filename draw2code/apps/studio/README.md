@@ -72,6 +72,11 @@ until `pnpm icons` has run.
   with the series and its JSON file, and undo like any other edit. The same
   right-click menu has Rename, Duplicate, Copy, Front/Back and Delete; on empty
   canvas it offers Paste, Select all and Fit.
+- **Arrows**: the toolbar's arrow buttons draw a single (`A`) or double (`D`)
+  arrow: drag from start to end, hold Shift for 0/45/90 degrees. An end over a
+  resource, shape, icon or text (or a container's border) attaches to it and
+  follows it; elsewhere it stays where you let go. Arrows are straight by
+  default and use the same inspector as links (route, line, arrows, color).
 - **Freehand**: `P` pen, `M` highlighter, `E` eraser (strokes only), `T` text.
   Strokes are real cells: select, move, resize, recolor and undo them.
 - **Picture book**: the strip at the bottom holds the series. *Next plate*

@@ -654,6 +654,8 @@ export class CanvasController {
       noEdgeStyle: true,
       curved: false,
       rounded: false,
+      strokeColor: '#4A5568',
+      fontColor: '#1F2933',
       endArrow: 'block',
       startArrow: double ? 'block' : 'none',
     } as CellStyle;

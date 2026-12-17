@@ -45,4 +45,22 @@ describe('graph serialization', () => {
     expect(graphToRecords(graph)).toEqual([]);
     graph.destroy();
   });
+
+  it('keeps drawn arrows with free ends, and attached ones', () => {
+    const host = document.createElement('div');
+    const graph = createGraph(host);
+    const records: CellRecord[] = [
+      { id: 'n1', kind: 'shape', shape: 'square', label: '', style: {}, bounds: { x: 0, y: 0, width: 80, height: 80 } },
+      { id: 'a1', kind: 'edge', label: '', style: { endArrow: 'block' }, arrow: 'single',
+        sourcePoint: [200, 40], targetPoint: [360, 40] },
+      { id: 'a2', kind: 'edge', label: 'sync', style: {}, arrow: 'double', source: 'n1', targetPoint: [300, 200] },
+    ];
+    recordsToGraph(graph, records);
+    const out = graphToRecords(graph);
+    expect(out.find((r) => r.id === 'a1')).toMatchObject({ arrow: 'single', sourcePoint: [200, 40], targetPoint: [360, 40] });
+    const a2 = out.find((r) => r.id === 'a2')!;
+    expect(a2).toMatchObject({ arrow: 'double', source: 'n1', targetPoint: [300, 200] });
+    expect(a2).not.toHaveProperty('sourcePoint');
+    graph.destroy();
+  });
 });
